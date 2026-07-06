@@ -1,0 +1,20 @@
+names:
+- '1'
+- '10'
+- '100'
+- '1000'
+- '20'
+- '200'
+- '5'
+- '50'
+- '500'
+nc: 9
+roboflow:
+  license: CC BY 4.0
+  project: philippine-money-komwe
+  url: https://universe.roboflow.com/philippine-money/philippine-money-komwe/dataset/1
+  version: 1
+  workspace: philippine-money
+test: ../test/images
+train: ../train/images
+val: ../valid/images
